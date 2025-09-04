@@ -1,0 +1,50 @@
+.navBar {
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    align-items: centre;
+
+}
+
+.navList ul {
+    display: flex;
+    list-style: none;
+    gap: 80px;
+}
+
+.navList ul li a {
+    text-decoration: none;
+    color: white;
+    font-weight: 450;
+    background-color: grey;
+    border-radius: 5px;
+}
+
+.navBar-toggler {
+    background-color: white ! important;
+    border: 2px solid white ! important;
+}
+
+.hero-sec {
+    height: 600px;
+    background-image: url("./assets/images/fdh.psd");
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.herosec h1 {
+    font-size: 80px;
+    background-color: white;
+    padding: 12px;
+    border-radius: 10px;
+}
+
+.sec2 {
+    display: flex;
+}
+

@@ -1,0 +1,23 @@
+.navBar{
+    background-color: aqua;
+}
+.listItems a{
+text-decoration: none;
+list-style: none;
+color: white;
+font-size: 28px;
+display: flex;
+}
+.navItems ul{
+    list-style: none;
+    display: flex;
+    gap: 24px;
+    align-items: center;
+    justify-content: center;
+}
+.nav{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+}
